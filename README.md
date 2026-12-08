@@ -1,6 +1,6 @@
 # Hospital Management System
 
-DBMS mini project (UE23CS351A) by Anvith Vegi (PES1UG24AM047) and Anirudh N (PES1UG24AM041).
+DBMS mini project (UE23CS351A) by MEHARAJUDDIN (PES1UG24AM159) and NIRANJAN (PES1UG24AM177).
 
 A web application for patients, doctors, appointments, prescriptions, admissions, billing and pharmacy stock. It uses **Next.js**, **PostgreSQL** and **Neo4j**. Access is controlled by four roles, enforced in the database itself.
 
